@@ -103,8 +103,7 @@ I reviewed every asset you uploaded and read the three public repos. Several sta
 - **Primary visual:** the PID Tuning screenshot, **cropped to the live step-response panel**. At full width the whole 1920 px window shrinks into unreadable UI, while the step response alone tells the story. It also echoes the hero trace.
 - **Inside the case:** the Real-time Graph screenshot (tracking goal vs. actual) and a 6–8 s muted clip from the bench video showing the arm moving next to the laptop. The phone footage is shaky and ends on an Excel sheet, so I'll take only the best few seconds and remove the audio. If that clip still isn't good enough, I'll drop it.
 - **Skipped:** the Control Table, Device Config and Sync Control screenshots (dense forms), and `st3215-hs-servo-motor-1.jpg` (a vendor product photo).
-- **Links:** none. The repo is private.
-- ⚠ **This chapter is blocked on the double-blind question in §10.**
+- **Links:** GitHub (public ServoPilot repository).
 
 ### 04 · Quiver — custom visual
 - **One-liner:** A single-node vector database built from scratch in Rust, with HNSW, SQ8 and IVF-PQ indexes, a checksummed WAL, crash recovery and filtered search.
@@ -141,7 +140,7 @@ Laid out as a vertical log of stages, each one or two lines, joined by a hairlin
 
 1. **Bring-up.** ROS 2 manipulation on the OpenMANIPULATOR-X and SO-101 arms.
 2. **A problem without a tool.** Both arms jittered. Dynamixel Wizard fixed the OMX, but nothing existed for the SO-101's ST3215 servos.
-3. **So I built one: ServoPilot.** Servo configuration, telemetry and PID tuning that fixed the arm. *(Paper status is subject to §10.)*
+3. **So I built one: ServoPilot.** Servo configuration, telemetry and PID tuning that fixed the arm. *(Published at IEEE INDICON 2026.)*
 4. **Vision-language-action models.** Evaluated MolmoAct and SmolVLA.
 5. **World action models.** Studied the pipelines of LingBot-VA, Fast-WAM and Efficient-WAM, and trained, fine-tuned and tested them.
 6. **Now: sim-to-real.** An actuator model for the SO-101 to close the simulation gap *(in progress)*, plus VR teleoperation in simulation to record manipulation datasets.
@@ -248,7 +247,7 @@ Each step gets its own commit pushed to the branch, with you as the author.
 
 ## 10. Decisions (resolved)
 
-1. **ServoPilot:** show the metrics and say the paper is under review (venue not named). No repo or source links.
+1. **ServoPilot:** show the metrics, note publication at IEEE INDICON 2026, and link the GitHub repository.
 2. **ServoPilot stack:** Python + PyQt desktop app, Linux and Windows.
 3. **Framework:** Astro, with Motion (Framer Motion) for reveals and interactions. React components run on Preact's compat layer, which cuts the runtime from ~67 KB to ~10 KB gzipped. First-load JS is ~50 KB gzipped in total.
 4. **Tagline:** "Built from scratch. Measured honestly." "Systems that scale" was considered and rejected because nothing on the page demonstrates scale, while every project demonstrates measurement.
