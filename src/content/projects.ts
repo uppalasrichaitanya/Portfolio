@@ -169,8 +169,7 @@ export const projects: Project[] = [
       { value: "21 ms", label: "mean REST API round-trip" },
     ],
     stack: ["Python", "PyQt", "Serial bus", "PID control", "REST API", "Linux · Windows"],
-    links: [],
-    linkNote: "Source private while the paper is under double-blind review.",
+    links: [{ label: "GitHub", href: "https://github.com/KMTI-ROBOPARADIGM/ServoPilot" }],
     media: {
       kind: "image",
       src: "/media/servo-step.webp",
@@ -219,7 +218,7 @@ export const projects: Project[] = [
         title: "Telemetry rate against reliability",
         body: "Polling faster makes the plots smoother, until the bus starts dropping packets. 70 Hz is the highest single-servo rate that stayed under our packet-loss threshold, so that's the ceiling the tool works to.",
       },
-      note: "Written up as a paper, currently under double-blind review.",
+      note: "Published at IEEE INDICON 2026.",
     },
   },
   {
@@ -276,7 +275,7 @@ export const experience = {
     },
     {
       title: "So I built one",
-      body: "ServoPilot: servo configuration, telemetry and PID tuning that fixed the arm. Written up as a paper, now under double-blind review.",
+      body: "ServoPilot: servo configuration, telemetry and PID tuning that fixed the arm. Published at IEEE INDICON 2026.",
       href: "/work/servopilot",
     },
     { title: "Vision-language-action models", body: "Ran and evaluated MolmoAct and SmolVLA on our arms." },
@@ -312,13 +311,13 @@ export const alsoBuilt: { name: string; desc: string; href?: string; npm?: strin
 
 export const about = {
   intro: [
-    "I'm a second-year Computer Science & Machine Learning student at Keshav Memorial College of Engineering (KMCE), Hyderabad, and an AI Research Intern at Teleparadigm Networks, where I work on robot arms, from servo control up to world action models.",
+    "I'm a third-year Computer Science & Machine Learning student at Keshav Memorial College of Engineering (KMCE), Hyderabad, and an AI Research Intern at Teleparadigm Networks, where I work on robot arms, from servo control up to world action models.",
     "Outside the lab I build things to understand them: a vector database in Rust, an orchestrator for coding agents, a static-analysis mapper. Each one ships with its numbers, including the ones that don't flatter it.",
   ],
   facts: [
     { label: "Based in", value: "Hyderabad, India" },
     { label: "Studying", value: "B.Tech CSM · KMCE '28" },
-    { label: "Research", value: "Paper under peer review" },
+    { label: "Research", value: "Published at IEEE INDICON 2026" },
     { label: "Now", value: "Sim-to-real for the SO-101" },
   ],
 };
@@ -327,7 +326,7 @@ export const stats: { value: number; decimals?: number; suffix?: string; pad?: n
   { value: 4, pad: 2, label: "systems built from scratch" },
   { value: 0.9961, decimals: 4, label: "Recall@10, Quiver on SIFT1M" },
   { value: 59, suffix: "%", label: "less servo tuning time" },
-  { value: 1, pad: 2, label: "paper under peer review" },
+  { value: 1, pad: 2, label: "paper published at IEEE INDICON 2026" },
 ];
 
 export const skills: { group: string; items: string[] }[] = [
